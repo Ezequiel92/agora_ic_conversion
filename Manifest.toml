@@ -107,10 +107,10 @@ version = "2.4.3"
 
 [[deps.HTTP]]
 deps = ["Base64", "CodecZlib", "Dates", "EnumX", "Logging", "PrecompileTools", "Random", "Reseau", "SHA", "TranscodingStreams", "URIs", "UUIDs", "Zlib_jll"]
-git-tree-sha1 = "48d59dc5887b523cc3c6d388f3ce79e51b67cc48"
+git-tree-sha1 = "1dadb5219f16dcca04c9eff1191f52dab9f1b882"
 registries = "General"
 uuid = "cd3eb016-35fb-5094-929b-558a96fad6f3"
-version = "2.16.0"
+version = "2.17.1"
 
 [[deps.HypertextLiteral]]
 deps = ["Tricks"]
@@ -215,10 +215,10 @@ version = "2026.11.5"
 
 [[deps.MsgPack]]
 deps = ["Serialization"]
-git-tree-sha1 = "f5db02ae992c260e4826fe78c942954b48e1d9c2"
+git-tree-sha1 = "efdce2e606ce3d8eb9d92cf41d47cee77f733f64"
 registries = "General"
 uuid = "99f44e22-a591-53d1-9472-aa23ef4bd671"
-version = "1.2.1"
+version = "1.3.1"
 
 [[deps.NetworkOptions]]
 uuid = "ca575930-c2e3-43a9-ace4-1e988b2c1908"
@@ -314,10 +314,10 @@ version = "1.0.1"
 
 [[deps.Reseau]]
 deps = ["NetworkOptions", "OpenSSL_jll", "PrecompileTools", "Random", "SHA"]
-git-tree-sha1 = "e3f752800e2037f4dfca55034679ccf4a41a3374"
+git-tree-sha1 = "3c0e6b275d112195668a5abd2d97093f9e0b1757"
 registries = "General"
 uuid = "802f3686-a58f-41ce-bb0c-3c43c75bba36"
-version = "1.7.1"
+version = "1.7.2"
 
 [[deps.SHA]]
 uuid = "ea8e919c-243c-51af-8825-aaa63cd721ce"
